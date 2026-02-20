@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Encuesta</title>
+</head>
+<body>
+
+  <h1>Encuesta: Hábitos Creativos</h1>
+
+  <form>
+
+    <!-- Nombre -->
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre"><br><br>
+
+    <!-- Edad -->
+    <label for="edad">Edad:</label><br>
+    <input type="number" id="edad" name="edad"><br><br>
+
+    <!-- Frecuencia de diseño -->
+    <p>¿Con qué frecuencia realizas actividades creativas?</p>
+    <input type="radio" name="frecuencia" value="diario"> Diario<br>
+    <input type="radio" name="frecuencia" value="semanal"> Semanal<br>
+    <input type="radio" name="frecuencia" value="ocasional"> Ocasional<br><br>
+
+    <!-- Programas que usa -->
+    <p>¿Qué programas de diseño utilizas?</p>
+    <input type="checkbox" name="programa" value="photoshop"> Photoshop<br>
+    <input type="checkbox" name="programa" value="illustrator"> Illustrator<br>
+    <input type="checkbox" name="programa" value="canva"> Canva<br><br>
+
+    <!-- Tipo de contenido favorito -->
+    <label for="contenido">¿Qué tipo de contenido creativo consumes más?</label><br>
+    <select id="contenido" name="contenido">
+      <option>Branding</option>
+      <option>Ilustración</option>
+      <option>Fotografía</option>
+      <option>Diseño Editorial</option>
+    </select><br><br>
+
+    <!-- Opinión -->
+    <label for="opinion">¿Por qué te interesa el diseño?</label><br>
+    <textarea id="opinion" name="opinion" rows="4" cols="40"></textarea><br><br>
+
+    <!-- Botón -->
+    <button type="submit">Enviar encuesta</button>
+
+  </form>
+<li><a href="index.html">Inicio</a></li>
+</body>
+</html>
